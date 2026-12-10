@@ -124,7 +124,7 @@ Weblinnk is a lightweight SaaS that lets anyone create and manage simple website
   {
     id: "draftcode",
     title: "DraftCode",
-    tagline: "Coding practice platform with AI-generated solutions",
+    tagline: "Coding practice platform with an AI coach",
     period: {
       start: "2024",
     },
@@ -136,6 +136,7 @@ Weblinnk is a lightweight SaaS that lets anyone create and manage simple website
       "Monaco Editor",
       "Firebase",
       "Google Gemini",
+      "Vercel Functions",
       "AWS API Gateway",
       "IndexedDB",
     ],
@@ -144,7 +145,9 @@ DraftCode is a coding practice platform for working through algorithm problems i
 
 - Problem library with a Monaco-powered editor (the editor behind VS Code) supporting JavaScript, Python, C++ and Java
 - Run and submit code against test cases through a sandboxed code-execution API on AWS
-- AI-generated solutions with step-by-step explanations, powered by Google Gemini
+- AI coach powered by Google Gemini that reads your code and test results: a three-step hint ladder, explanations of why a test case failed, and Big-O code reviews
+- Gemini answers stream from a Vercel Function that only serves signed-in users (Firebase ID tokens verified with WebCrypto)
+- On-demand AI solutions with intuition, approach, complexity and a walkthrough
 - Firebase authentication and submission history, with code autosaved per problem and language in IndexedDB
 - Keyboard shortcuts for running and submitting code
     `,
