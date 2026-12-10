@@ -45,7 +45,7 @@ StoreUp lets South African businesses open an online store in minutes: pick a te
     period: {
       start: "2026",
     },
-    link: "https://github.com/mulelur/rocket",
+    link: "https://zap-omega-rosy.vercel.app",
     skills: [
       "Next.js",
       "TypeScript",
@@ -75,7 +75,7 @@ Rocket is a Postman-style API client for the web that syncs your requests to the
       start: "2025",
       end: "2025",
     },
-    link: "https://github.com/mulelur/QuickSolution",
+    link: "https://quicksolution-olive.vercel.app",
     skills: [
       "Python",
       "FastAPI",
@@ -156,7 +156,7 @@ DraftCode is a coding practice platform for working through algorithm problems i
     period: {
       start: "2024",
     },
-    link: "https://github.com/mulelur/grapes",
+    link: "https://grapes-sooty.vercel.app",
     skills: [
       "Tauri v2",
       "Rust",
@@ -172,7 +172,7 @@ Grapes is a cross-platform desktop client for social blogging, built with Tauri 
 - Home feed, post threads with replies, user profiles and a trending panel
 - Tauri v2 shell for a small, fast native app on macOS, Windows and Linux
 - GitHub Actions release pipeline that builds installers for every platform on each version tag
-- Same frontend also runs in the browser as a web demo
+- Same frontend runs in the browser as a [live web demo](https://grapes-sooty.vercel.app); source on [GitHub](https://github.com/mulelur/grapes)
     `,
   },
   {
