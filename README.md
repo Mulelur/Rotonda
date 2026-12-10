@@ -9,8 +9,8 @@ Live site: [rotonda-bice.vercel.app](https://rotonda-bice.vercel.app)
 - **[StoreUp](https://storeup.co.za)**: e-commerce platform for South African small businesses (Yoco payments, The Courier Guy delivery, multi-store subdomains)
 - **[Rocket](https://github.com/mulelur/rocket)**: Postman-style API client for the web (Next.js, Convex, Clerk)
 - **[QuickSolution](https://github.com/mulelur/QuickSolution)**: AI-assisted finance data aggregation dashboard (FastAPI, Next.js, Gemini)
-- **[DraftCode](https://draft-code-one.vercel.app)**: AI-powered coding practice platform
-- **[Grapes](https://github.com/mulelur/grapes)**: cross-platform desktop blogging app (Tauri, Rust, React)
+- **[DraftCode](https://draft-code-one.vercel.app)**: coding practice platform with AI-generated solutions (React, Monaco, Firebase, Gemini)
+- **[Grapes](https://github.com/mulelur/grapes)**: desktop social blogging client prototype (Tauri v2, Rust, React)
 
 Edit content in `src/features/profile/data/` (`user.ts`, `projects.ts`, `experiences.ts`, `tech-stack.ts`, …).
 

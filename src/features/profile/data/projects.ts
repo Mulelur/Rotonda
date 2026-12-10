@@ -57,13 +57,14 @@ StoreUp lets South African businesses open an online store in minutes: pick a te
       "shadcn/ui",
     ],
     description: `
-Rocket is a Postman-style API client built for the web, with real-time sync across devices.
+Rocket is a Postman-style API client for the web that syncs your requests to the cloud when you sign in.
 
-- Build, send and inspect HTTP requests with status, timing, headers and response-size breakdowns
-- Organise requests into nested folders and collections stored in Convex, synced in real time
-- Auth helpers for Basic, Bearer and OAuth 2.0 flows
-- Monaco-powered body editor and rich-text request documentation with Tiptap
-- Offline-first local state with Zustand, resizable split-pane layout and a command palette
+- Build, send and inspect HTTP requests with status, timing, size, headers and syntax-highlighted responses
+- Organise requests into nested folders stored in Convex, tied to your Clerk account
+- Basic and Bearer auth helpers
+- Monaco-powered request and response editors, plus rich-text folder notes with Tiptap
+- Works signed out with local state (Zustand), then syncs once you sign in, with a live sync-status badge
+- Resizable split-pane layout that adapts to mobile
     `,
   },
   {
@@ -122,8 +123,8 @@ Weblinnk is a lightweight SaaS that lets anyone create and manage simple website
   },
   {
     id: "draftcode",
-    title: "DraftCode.io",
-    tagline: "AI-powered coding practice platform",
+    title: "DraftCode",
+    tagline: "Coding practice platform with AI-generated solutions",
     period: {
       start: "2024",
     },
@@ -131,36 +132,47 @@ Weblinnk is a lightweight SaaS that lets anyone create and manage simple website
     skills: [
       "React",
       "TypeScript",
+      "Vite",
       "Monaco Editor",
-      "AI Integration",
-      "REST APIs",
-      "Developer Tools",
+      "Firebase",
+      "Google Gemini",
+      "AWS API Gateway",
+      "IndexedDB",
     ],
     description: `
-DraftCode.io is an AI-powered coding practice and learning platform that helps developers solve programming challenges efficiently.
+DraftCode is a coding practice platform for working through algorithm problems in the browser.
 
-- Browser-based code editor built on Monaco (the editor behind VS Code)
-- AI-powered contextual code suggestions and step-by-step explanations
-- Workflows to validate logic, accelerate experimentation and improve learning outcomes
-- Focused on developer experience, performance and scalability
+- Problem library with a Monaco-powered editor (the editor behind VS Code) supporting JavaScript, Python, C++ and Java
+- Run and submit code against test cases through a sandboxed code-execution API on AWS
+- AI-generated solutions with step-by-step explanations, powered by Google Gemini
+- Firebase authentication and submission history, with code autosaved per problem and language in IndexedDB
+- Keyboard shortcuts for running and submitting code
     `,
   },
   {
     id: "grapes",
     title: "Grapes",
-    tagline: "Cross-platform desktop blogging app",
+    tagline: "Desktop social blogging client (UI prototype)",
     period: {
       start: "2024",
     },
     link: "https://github.com/mulelur/grapes",
-    skills: ["Tauri", "Rust", "React", "TypeScript", "shadcn/ui", "Desktop"],
+    skills: [
+      "Tauri v2",
+      "Rust",
+      "React",
+      "TypeScript",
+      "React Router",
+      "Tailwind CSS",
+      "GitHub Actions",
+    ],
     description: `
-Grapes is a multi-platform desktop blogging application built with modern, high-performance technologies.
+Grapes is a cross-platform desktop client for social blogging, built with Tauri and React. It is currently a UI prototype running on sample data.
 
-- Cross-platform desktop app using Tauri and Rust for performance and security
-- User interface built with React and shadcn/ui
-- Low memory footprint, fast startup time and native OS integration
-- Modular architecture designed for future plugins and extensions
+- Home feed, post threads with replies, user profiles and a trending panel
+- Tauri v2 shell for a small, fast native app on macOS, Windows and Linux
+- GitHub Actions release pipeline that builds installers for every platform on each version tag
+- Same frontend also runs in the browser as a web demo
     `,
   },
   {
