@@ -4,14 +4,14 @@ import { motion, useMotionValueEvent, useScroll } from "motion/react";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
-import { ChanhDaiMark } from "./chanhdai-mark";
+import { SITE_MARK_PATH, SITE_MARK_VIEWBOX, SiteMark } from "./site-mark";
 
 export function SiteHeaderMark() {
   const pathname = usePathname();
-  return pathname === "/" ? <ChanhDaiMarkMotion /> : <ChanhDaiMark />;
+  return pathname === "/" ? <SiteMarkMotion /> : <SiteMark />;
 }
 
-function ChanhDaiMarkMotion() {
+function SiteMarkMotion() {
   const { scrollY } = useScroll();
   const [visible, setVisible] = useState(false);
   const distanceRef = useRef(160);
@@ -39,7 +39,7 @@ function ChanhDaiMarkMotion() {
   return (
     <motion.svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 512 256"
+      viewBox={SITE_MARK_VIEWBOX}
       initial={{
         opacity: 0,
         transform: "translateY(8px)",
@@ -50,10 +50,7 @@ function ChanhDaiMarkMotion() {
       }}
       transition={{ duration: 0.3 }}
     >
-      <path
-        d="M192 256H64v-64h128v64ZM448 64H320v128h128v64H256V0h192v64ZM64 192H0V64h64v128ZM512 192h-64V64h64v128ZM192 64H64V0h128v64Z"
-        fill="currentColor"
-      />
+      <path d={SITE_MARK_PATH} fill="currentColor" />
     </motion.svg>
   );
 }

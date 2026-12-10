@@ -1,20 +1,24 @@
-# [Rotonda](https://Rotonda.com)
+# Rotonda Mulelu — Portfolio
 
-A minimal portfolio, component registry, and blog to showcase my work as a Design Engineer.
+The personal portfolio of **Rotonda Mulelu**, a Software Engineer (DevSecOps & Backend) based in Johannesburg, South Africa.
 
-Check out the live site: [rotonda.com](https://rotonda.com)
+Live site: [rotonda-bice.vercel.app](https://rotonda-bice.vercel.app)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="">
-  <source media="(prefers-color-scheme: light)" srcset="">
-  <img src="" alt="Screenshot">
-</picture>
+## Featured projects
+
+- **[StoreUp](https://storeup.co.za)**: e-commerce platform for South African small businesses (Yoco payments, The Courier Guy delivery, multi-store subdomains)
+- **[Rocket](https://github.com/mulelur/rocket)**: Postman-style API client for the web (Next.js, Convex, Clerk)
+- **[QuickSolution](https://github.com/mulelur/QuickSolution)**: AI-assisted finance data aggregation dashboard (FastAPI, Next.js, Gemini)
+- **[DraftCode](https://draft-code-one.vercel.app)**: AI-powered coding practice platform
+- **[Grapes](https://github.com/mulelur/grapes)**: cross-platform desktop blogging app (Tauri, Rust, React)
+
+Edit content in `src/features/profile/data/` (`user.ts`, `projects.ts`, `experiences.ts`, `tech-stack.ts`, …).
 
 ## Overview
 
 ### Tech Stack
 
-- Next.js 15
+- Next.js
 - Tailwind CSS v4
 - shadcn/ui
 
@@ -32,7 +36,7 @@ Check out the live site: [rotonda.com](https://rotonda.com)
 
 Licensed under the [MIT license](./LICENSE).
 
-You're free to use my code! Just make sure to <ins>remove all my personal information</ins> before publishing your website. It's awesome to see my code being useful to someone!
+Based on the open-source portfolio template by [ncdai](https://github.com/ncdai/chanhdai.com).
 
 ## Acknowledgments
 
