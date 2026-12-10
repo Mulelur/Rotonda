@@ -26,6 +26,8 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
   --color-info: var(--info);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
   --color-success: var(--success);
   --color-destructive: var(--destructive);
   --color-link: var(--link);
@@ -73,6 +75,10 @@
 }
 
 :root {
+  /* emerald-600 */
+  --brand: oklch(0.596 0.145 163.225);
+  --brand-foreground: oklch(0.985 0 0);
+
   /* white */
   --background: oklch(1 0 0);
 
@@ -162,6 +168,10 @@
 }
 
 .dark {
+  /* emerald-400 */
+  --brand: oklch(0.765 0.177 163.223);
+  --brand-foreground: oklch(0.141 0.005 285.823);
+
   /* zinc-950 */
   --background: oklch(0.141 0.005 285.823);
 
@@ -333,5 +343,26 @@
 
   [data-highlighted-line] {
     @apply bg-code-highlight;
+  }
+}
+
+@utility animate-fade-up {
+  animation: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
   }
 }

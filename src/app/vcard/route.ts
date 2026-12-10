@@ -1,3 +1,6 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
+
 import { NextResponse } from "next/server";
 import sharp from "sharp";
 import VCard from "vcard-creator";
@@ -38,19 +41,11 @@ export async function GET() {
 
 async function getVCardPhoto(url: string) {
   try {
-    const res = await fetch(url);
+    const buffer = url.startsWith("/")
+      ? await readFile(join(process.cwd(), "public", url))
+      : await fetchImage(url);
 
-    if (!res.ok) {
-      return null;
-    }
-
-    const buffer = Buffer.from(await res.arrayBuffer());
-    if (buffer.length === 0) {
-      return null;
-    }
-
-    const contentType = res.headers.get("Content-Type") || "";
-    if (!contentType.startsWith("image/")) {
+    if (!buffer || buffer.length === 0) {
       return null;
     }
 
@@ -64,6 +59,16 @@ async function getVCardPhoto(url: string) {
   } catch {
     return null;
   }
+}
+
+async function fetchImage(url: string) {
+  const res = await fetch(url);
+  if (!res.ok) return null;
+
+  const contentType = res.headers.get("Content-Type") || "";
+  if (!contentType.startsWith("image/")) return null;
+
+  return Buffer.from(await res.arrayBuffer());
 }
 
 async function convertImageToJpeg(imageBuffer: Buffer): Promise<Buffer> {
