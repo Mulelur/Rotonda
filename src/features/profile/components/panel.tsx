@@ -38,7 +38,11 @@ function PanelTitle({
   return (
     <Comp
       data-slot="panel-title"
-      className={cn("text-3xl font-semibold", className)}
+      className={cn(
+        "flex items-baseline text-3xl font-semibold tracking-tight",
+        "[counter-increment:section] before:mr-3 before:font-mono before:text-sm before:font-normal before:text-brand before:content-[counter(section,decimal-leading-zero)]",
+        className
+      )}
       {...props}
     />
   );

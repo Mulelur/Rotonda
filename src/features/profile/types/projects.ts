@@ -2,6 +2,8 @@ export type Project = {
   /** Stable unique identifier (used as list key/anchor). */
   id: string;
   title: string;
+  /** Optional one-line summary shown under the title. */
+  tagline?: string;
   /**
    * Project period for display and sorting.
    * Use "MM.YYYY" format. Omit `end` for ongoing projects.

@@ -3,7 +3,7 @@ import type { NavItem } from "@/types/nav";
 
 export const SITE_INFO = {
   name: USER.displayName,
-  url: process.env.APP_URL || "https://rotonda.com",
+  url: process.env.APP_URL || "https://rotonda-bice.vercel.app",
   ogImage: USER.ogImage,
   description: USER.bio,
   keywords: USER.keywords,
@@ -21,11 +21,11 @@ export const MAIN_NAV: NavItem[] = [
   },
 ];
 
-export const SOURCE_CODE_GITHUB_REPO = "mulelur/rotonda";
-export const SOURCE_CODE_GITHUB_URL = "https://github.com/mulelur";
+export const SOURCE_CODE_GITHUB_REPO = "mulelur/Rotonda";
+export const SOURCE_CODE_GITHUB_URL = "https://github.com/mulelur/Rotonda";
 
 export const UTM_PARAMS = {
-  utm_source: "rotonda.com",
+  utm_source: "rotonda-portfolio",
   utm_medium: "portfolio_website",
   utm_campaign: "referral",
 };

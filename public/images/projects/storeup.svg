@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#0f172a"/>
+  <!-- shopping bag with an up arrow: "store, up" -->
+  <g transform="translate(540 560)">
+    <path d="M-250 -170 H250 L220 300 H-220 Z" fill="#ffffff"/>
+    <path d="M-120 -170 V-235 a120 120 0 0 1 240 0 V-170" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round"/>
+    <path d="M0 210 V-40" stroke="#16a34a" stroke-width="64" stroke-linecap="round"/>
+    <path d="M-105 60 L0 -50 L105 60" fill="none" stroke="#16a34a" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

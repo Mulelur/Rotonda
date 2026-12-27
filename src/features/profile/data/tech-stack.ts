@@ -32,6 +32,20 @@ export const TECH_STACK: TechStack[] = [
     categories: ["Language"],
   },
   {
+    key: "csharp",
+    title: "C#",
+    href: "https://learn.microsoft.com/dotnet/csharp/",
+    categories: ["Language"],
+  },
+  {
+    key: "rust",
+    title: "Rust",
+    href: "https://www.rust-lang.org/",
+    categories: ["Language"],
+    invertOnDark: true,
+  },
+
+  {
     key: "nodejs",
     title: "Node.js",
     href: "https://nodejs.org/",
@@ -43,6 +57,20 @@ export const TECH_STACK: TechStack[] = [
     href: "https://bun.sh/",
     categories: ["Runtime Environment"],
   },
+  {
+    key: "express",
+    title: "Express",
+    href: "https://expressjs.com/",
+    categories: ["Framework"],
+    invertOnDark: true,
+  },
+  {
+    key: "fastapi",
+    title: "FastAPI",
+    href: "https://fastapi.tiangolo.com/",
+    categories: ["Framework"],
+  },
+
   {
     key: "react",
     title: "React",
@@ -126,6 +154,26 @@ export const TECH_STACK: TechStack[] = [
     categories: ["Framework"],
   },
   {
+    key: "tauri",
+    title: "Tauri",
+    href: "https://tauri.app/",
+    categories: ["Framework", "Desktop"],
+  },
+  {
+    key: "vite",
+    title: "Vite",
+    href: "https://vite.dev/",
+    categories: ["Build Tool"],
+  },
+  {
+    key: "unity",
+    title: "Unity",
+    href: "https://unity.com/",
+    categories: ["Game Engine"],
+    invertOnDark: true,
+  },
+
+  {
     key: "git",
     title: "Git",
     href: "https://git-scm.com/",
@@ -138,11 +186,43 @@ export const TECH_STACK: TechStack[] = [
     categories: ["Containerization"],
   },
   {
+    key: "githubactions",
+    title: "GitHub Actions",
+    href: "https://github.com/features/actions",
+    categories: ["CI/CD"],
+  },
+  {
+    key: "cloudflare",
+    title: "Cloudflare",
+    href: "https://www.cloudflare.com/",
+    categories: ["Cloud", "CDN"],
+  },
+  {
+    key: "firebase",
+    title: "Firebase",
+    href: "https://firebase.google.com/",
+    categories: ["Cloud", "BaaS"],
+  },
+  {
+    key: "linux",
+    title: "Linux",
+    href: "https://www.linux.org/",
+    categories: ["Operating System"],
+  },
+
+  {
     key: "mysql",
     title: "MySQL",
     href: "https://www.mysql.com/",
     categories: ["Database"],
   },
+  {
+    key: "postgresql",
+    title: "PostgreSQL",
+    href: "https://www.postgresql.org/",
+    categories: ["Database"],
+  },
+
   {
     key: "mongodb",
     title: "MongoDB",
@@ -174,10 +254,4 @@ export const TECH_STACK: TechStack[] = [
     categories: ["Tools", "AI"],
     theme: true,
   },
-  // {
-  //   key: "zalo-mini-app",
-  //   title: "Zalo Mini App",
-  //   href: "https://mini.zalo.me/",
-  //   categories: ["Other"],
-  // },
 ];

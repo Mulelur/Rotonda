@@ -33,7 +33,7 @@ export function Overview() {
             <span className="flex items-center gap-1">
               <Image
                 src="https://flagcdn.com/za.svg"
-                alt="US Flag"
+                alt="South African flag"
                 className="inline-block h-4 w-4"
                 width={500}
                 height={500}

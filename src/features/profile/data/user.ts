@@ -7,40 +7,56 @@ export const USER: User = {
   username: "mulelur",
   gender: "male",
   pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  bio: "Software engineer building secure, scalable products for the web and cloud.",
   flipSentences: [
     "Creating with code. Small details matter.",
-    "DevSecOps Engineer",
-    "Open Source Contributor",
+    "DevSecOps & Backend Engineer",
+    "Founder of Weblinnk & StoreUp",
   ],
   address: "Lonehill, Johannesburg, South Africa",
-  phoneNumber: "MDcxMjA1MTM1Mw==", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
+  phoneNumber: "KzI3NzEyMDUxMzUz", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
   email: "cm90b25kd2FtdWxlbHVAZ21haWwuY29t", // base64 encoded
-  website: "https://mulelur.com",
+  website: "https://rotonda-bice.vercel.app",
   jobTitle: "Software Engineer",
   jobs: [
     {
-      title: "Software Developer",
-      company: "port443",
+      title: "DevSecOps / Backend Engineer",
+      company: "Port443",
       website: "https://port443.co.za",
+    },
+    {
+      title: "Founder & Director",
+      company: "Weblinnk",
+      website: "https://storeup.co.za",
     },
   ],
   about: `
-Hello, World! I am Rotonda — a Software Engineer passionate about creating high-performance, user-centric software solutions with intuitive and engaging designs.
+Hello, World! I am Rotonda, a Software Engineer from Johannesburg, South Africa, who loves turning ideas into secure, reliable and well-crafted software.
 
-With 4+ years of experience, I specialize in building high-quality web and desktop applications using Next.js, React, TypeScript, Python, Rust, and modern front-end technologies. Beyond work, I love exploring new technologies and turning ideas into reality through personal projects.
+I have been building software since 2018, from freelance e-commerce and real-time web apps, to WebRTC softphones and cloud VoIP billing systems, to my current role at **Port443**, where I build Python and AWS data pipelines that integrate enterprise security platforms like Microsoft Defender, Qualys, CyberArk and Mimecast.
 
-One of my key projects, [Draftcode.io](https://draftcode.io), enhances the Zalo experience on PC and Web, surpassing 80,000 downloads on [SourceForge](https://sourceforge.net/projects/zadark) and 15,000 active users on the [Chrome Web Store](https://chromewebstore.google.com/detail/llfhpkkeljlgnjgkholeppfnepmjppob) since 2022.
+On the side I run **Weblinnk**, and I am building [StoreUp](https://storeup.co.za): an e-commerce platform that lets South African businesses open an online store in minutes, with Yoco card payments, The Courier Guy delivery and live order tracking, all self-hosted on a Docker, Caddy and Cloudflare stack I designed and operate.
 
-I'm also the creator of [weblinnk](https://react-wheel-picker.chanhdai.com) — iOS-like wheel picker for React with smooth inertia scrolling and infinite loop support. It has earned 221 stars on [GitHub](https://github.com/ncdai/react-wheel-picker) and was selected for **Vercel Open Source Program** summer 2025 cohort, receiving $3,600 in Vercel platform credits, an OSS Starter Pack, and priority community support to fuel its ongoing development.
+I enjoy working across the whole stack (React, TypeScript, Node.js, Python, Rust) and care about the small details that make software feel fast and trustworthy.
 
-Let's connect and collaborate!
+Let's connect and build something great together!
   `,
-  avatar:
-    "https://firebasestorage.googleapis.com/v0/b/weblinnk-project.appspot.com/o/Rotonde%20Photo.jpg?alt=media&token=02adc349-bbfc-4288-8021-302e0f4116e3",
+  avatar: "/images/avatar.jpg",
   ogImage:
-    "https://assets.chanhdai.com/images/screenshot-og-image-light.png?t=1755355653",
-  namePronunciationUrl: "https://assets.chanhdai.com/audio/chanhdai.mp3",
-  keywords: [],
+    "/og/simple?title=Rotonda%20Mulelu%20%E2%80%94%20Software%20Engineer",
+  keywords: [
+    "Rotonda Mulelu",
+    "Software Engineer",
+    "DevSecOps",
+    "Backend Engineer",
+    "Full Stack Developer",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Python",
+    "AWS",
+    "Johannesburg",
+    "South Africa",
+  ],
   dateCreated: "2023-10-20", // YYYY-MM-DD
 };
